@@ -1,0 +1,19 @@
+{
+  "appiumUrl": "http://localhost:4723",
+  "platform": "android",
+    "android": {
+      "platformName": "Android",
+      "deviceName": "emulator-5554",
+      "app": "app/mda-2.2.0-25.apk",
+      "platformVersion": "12.0",
+      "automationName" : "UiAutomator2",
+      "appium:appActivity": "com.saucelabs.mydemoapp.android.view.activities.SplashActivity",
+      "appium:appPackage": "com.saucelabs.mydemoapp.android"
+    },
+    "ios": {
+      "platformName": "iOS",
+      "deviceName": "iPhone Simulator",
+      "app": "path/to/ios/app.app",
+      "platformVersion": "15.0"
+    }
+}
